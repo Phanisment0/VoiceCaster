@@ -1,0 +1,6 @@
+name: voicecaster
+version: ${version}
+author: Phanisment
+description: test
+main: io.phanisment.voicecaster.VoiceCaster
+api-version: 1.20
